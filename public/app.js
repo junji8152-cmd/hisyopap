@@ -20,7 +20,7 @@ async function refreshDashboard() {
   ]);
   document.getElementById('stat-notes').textContent = notes.length;
   document.getElementById('stat-tasks').textContent = tasks.length;
-  document.getElementById('stat-pending').textContent = tasks.filter((t) => !t.done).length;
+  document.getElementById('stat-done').textContent = tasks.filter((t) => t.done).length;
   renderNotes(notes);
   renderTasks(tasks);
   renderReflections(reflections);
