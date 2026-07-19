@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自分専用秘書アプリ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>秘書アプリ</h1>
+
+  <section class="dashboard">
+    <div class="stat-card">
+      <div class="stat-value" id="stat-notes">0</div>
+      <div class="stat-label">メモ件数</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-tasks">0</div>
+      <div class="stat-label">タスク件数</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-pending">0</div>
+      <div class="stat-label">未完了タスク</div>
+    </div>
+  </section>
+
+  <section class="panel latest-reflection">
+    <h2>最新の週次振り返り</h2>
+    <div id="latest-reflection">まだ振り返りが記録されていません</div>
+  </section>
+
+  <div class="columns">
+    <section class="panel">
+      <h2>メモ</h2>
+      <form id="note-form" class="add-form">
+        <input type="text" id="note-title" placeholder="タイトル" required>
+        <textarea id="note-content" placeholder="本文" rows="3" required></textarea>
+        <button type="submit">メモを追加</button>
+      </form>
+      <ul id="note-list" class="item-list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>タスク</h2>
+      <form id="task-form" class="add-form">
+        <input type="text" id="task-title" placeholder="タスクを入力" required>
+        <button type="submit">タスクを追加</button>
+      </form>
+      <ul id="task-list" class="item-list"></ul>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2>週次振り返り</h2>
+    <form id="reflection-form" class="add-form">
+      <textarea id="reflection-comment" placeholder="今週の振り返りコメント" rows="3" required></textarea>
+      <button type="submit">振り返りを保存</button>
+    </form>
+    <ul id="reflection-list" class="item-list"></ul>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

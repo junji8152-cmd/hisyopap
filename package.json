@@ -1,0 +1,9 @@
+{
+  "name": "secretary-app",
+  "version": "1.0.0",
+  "description": "自分専用の秘書アプリ",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
